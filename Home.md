@@ -1,12 +1,11 @@
-مرحباً بكم في صفحة xbr7h
-
+**_xbr7h مرحباً بكم في صفحة_**
 <!DOCTYPE html>
 <html>
 <body>
 
 <h1>The fieldset element</h1>
 
-<form action="/action_page.php">
+<form action="/xbr7h11.com">
  <fieldset>
   <legend>Personalia:</legend>
   <label for="fname">xbr7h:</label>
