@@ -1,4 +1,4 @@
-Welcome to the xbr7h wiki!
+مرحباً بكم في صفحة xbr7h
 
 <!DOCTYPE html>
 <html>
